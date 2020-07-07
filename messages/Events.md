@@ -1,0 +1,65 @@
+## Events
+This message type is used to send event messages from dwm. This message should
+not be sent from a client, but only received by a client who has subscribed to
+a dwm event. To learn how to subscribe to events, go to
+[Subscribe](./Subscribe.md). The payload of this message depends on the event
+type.
+
+
+### Tag Change Events
+The `tag_change_event` event message will have a payload in the following
+format:
+```
+{
+  "tag_change_event": {
+    "monitor_number": 0,
+    "old": {
+      "selected": 4,
+      "occupied": 1,
+      "urgent": 0
+    },
+    "new": {
+      "selected": 1,
+      "occupied": 1,
+      "urgent": 0
+    },
+  }
+}
+```
+
+
+### Layout Change Events
+The `layout_change_event` event message will have a payload in the following
+format:
+```
+{
+  "layout_change_event": {
+    "monitor_number": 0,
+    "old": "[]=",
+    "new": "[2]"
+  }
+}
+```
+
+
+### Selected Client Change Events
+The `selected_client_change_event` event message will have a payload in the
+following format:
+```
+{
+  "selected_client_change_event": {
+    "monitor_number": 0,
+    "old": 23068678,
+    "new": 8388613
+  }
+}
+```
+The values associated with the `old` and `new` keys are window XIDs that can be
+provided in the [Get DWM Client command](./Get-DWM-Client.md) to retrieve
+properties about the clients.
+
+
+### Special Notes
+The monitor number corresponds to the index of the monitor where this event
+occured. The monitor numbers are listed in the properties of the monitor which
+can be retrieved using the [Get Monitors command](./Get-Monitors.md).
