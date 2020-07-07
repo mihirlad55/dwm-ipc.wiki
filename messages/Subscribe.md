@@ -55,4 +55,4 @@ not exist, you will receive a reply as follows:
 ```
 
 ### Receiving Events
-To learn more about receiving events, go to the [Events page](./Events.md).
+To learn more about receiving events, go to the [Events page](./Events).

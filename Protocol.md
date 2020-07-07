@@ -38,5 +38,5 @@ Here is a sample message header in hex format:
 
 After the IPC header, the payload/message should follow in JSON format. To view
 all the implemented message types and formats, view the
-[Messages wiki page](./../Messages.md)
+[Messages wiki page](./Messages)
 

@@ -2,7 +2,7 @@
 This message type is used to send event messages from dwm. This message should
 not be sent from a client, but only received by a client who has subscribed to
 a dwm event. To learn how to subscribe to events, go to
-[Subscribe](./Subscribe.md). The payload of this message depends on the event
+[Subscribe](./Subscribe). The payload of this message depends on the event
 type.
 
 
@@ -55,11 +55,11 @@ following format:
 }
 ```
 The values associated with the `old` and `new` keys are window XIDs that can be
-provided in the [Get DWM Client command](./Get-DWM-Client.md) to retrieve
+provided in the [Get DWM Client command](./Get-DWM-Client) to retrieve
 properties about the clients.
 
 
 ### Special Notes
 The monitor number corresponds to the index of the monitor where this event
 occured. The monitor numbers are listed in the properties of the monitor which
-can be retrieved using the [Get Monitors command](./Get-Monitors.md).
+can be retrieved using the [Get Monitors command](./Get-Monitors).
