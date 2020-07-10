@@ -7,30 +7,40 @@ similar to this:
 [
   {
     "layout_symbol": "[]=",
-    "mfact": 0.55,
+    "mfact": 0.55000001192092895508,
     "nmaster": 1,
     "num": 0,
     "bar_y": 0,
     "show_bar": true,
     "top_bar": true,
+    "bar_window_id": 4194317,
     "screen": {
       "x": 0,
       "y": 0,
       "width": 1920,
-      "height": 1080,
+      "height": 1080
+    },
+    "window": {
+      "x": 0,
+      "y": 36,
+      "width": 1920,
+      "height": 1044
     },
     "tag_set": {
-      "old": 1,
+      "old": 0,
       "current": 1
     },
     "layout": {
       "old": "><>",
       "current": "[]="
     },
-    "selected_client": 23068678,
+    "selected_client": 6291470,
     "stack": [
-      23068678,
-      8388613
+      6291470,
+      6291457
+    ],
+    "clients": [
+      6291457
     ]
   },
   {
