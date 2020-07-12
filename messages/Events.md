@@ -34,9 +34,15 @@ format:
 ```
 {
   "layout_change_event": {
-    "monitor_number": 0,
-    "old": "[]=",
-    "new": "[2]"
+    "monitor_number": 1,
+    "old": {
+      "symbol": "[]=",
+      "address": 94018172152480
+    },
+    "new": {
+      "symbol": "[2]",
+      "address": 94018172152512
+    }
   }
 }
 ```
@@ -63,3 +69,8 @@ properties about the clients.
 The monitor number corresponds to the index of the monitor where this event
 occured. The monitor numbers are listed in the properties of the monitor which
 can be retrieved using the [Get Monitors command](./Get-Monitors).
+
+The layout symbol should NOT be relied upon as an accurate method of
+differentiating between layouts. The monocle layout, for example, can have
+different layout symbols based on the number of clients in view, but the address
+of the layout will always be constant per dwm session.

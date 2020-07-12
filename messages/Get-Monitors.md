@@ -31,8 +31,8 @@ similar to this:
       "current": 1
     },
     "layout": {
-      "old": "><>",
-      "current": "[]="
+        "old_address": 94018172152496,
+        "current_address": 94018172152480
     },
     "selected_client": 6291470,
     "stack": [

@@ -19,6 +19,11 @@ message type is not used/needed. You will receive a message similar to this:
 ]
 ```
 
-The `layout_address` key contains the address of that particular Layout struct.
-This address can be specified as an argument for the `setlayout` command to
-change the layout to that layout.
+The `layout_address` key contains the address of that particular Layout struct
+in memory. This address can be specified as an argument for the `setlayoutsafe`
+command to change the layout to that layout.
+
+The layout symbol should NOT be relied upon as an accurate method of
+differentiating between layouts. The monocle layout, for example, can have
+different layout symbols based on the number of clients in view, but the address
+of the layout will always be constant per dwm session.
