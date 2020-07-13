@@ -12,17 +12,17 @@ format:
 ```
 {
   "tag_change_event": {
-    "monitor_number": 0,
-    "old": {
-      "selected": 4,
-      "occupied": 1,
+    "monitor_number": 1,
+    "old_state": {
+      "selected": 10,
+      "occupied": 3,
       "urgent": 0
     },
-    "new": {
-      "selected": 1,
-      "occupied": 1,
+    "new_state": {
+      "selected": 8,
+      "occupied": 3,
       "urgent": 0
-    },
+    }
   }
 }
 ```
@@ -35,14 +35,10 @@ format:
 {
   "layout_change_event": {
     "monitor_number": 1,
-    "old": {
-      "symbol": "[]=",
-      "address": 94018172152480
-    },
-    "new": {
-      "symbol": "[2]",
-      "address": 94018172152512
-    }
+    "old_symbol": "[2]",
+    "old_address": 94559310858944,
+    "new_symbol": "[]=",
+    "new_address": 94559310858912
   }
 }
 ```
@@ -54,9 +50,9 @@ following format:
 ```
 {
   "selected_client_change_event": {
-    "monitor_number": 0,
-    "old": 23068678,
-    "new": 8388613
+    "moniter_number": 1,
+    "old_win_id": 67108870,
+    "new_win_id": 65011718
   }
 }
 ```

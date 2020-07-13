@@ -5,16 +5,16 @@ message type is not used/needed. You will receive a message similar to this:
 ```
 [
   {
-    "layout_symbol": "[]=",
-    "layout_address": 1154016
+    "symbol": "[]=",
+    "address": 94559310858912
   },
   {
-    "layout_symbol": "><>",
-    "layout_address": 1154032
+    "symbol": "><>",
+    "address": 94559310858928
   },
   {
-    "layout_symbol": "[]=",
-    "layout_address": 1154048
+    "symbol": "[M]",
+    "address": 94559310858944
   }
 ]
 ```

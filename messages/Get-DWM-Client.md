@@ -22,47 +22,57 @@ exists, you will receive a JSON document reply with the properties of the client
 similar to below:
 ```
 {
-  "name": dwm-msg,
-  "mina": 0.0,
-  "maxa": 0.0,
-  "tags": 1,
-  "window_id": 23068678,
-  "monitor_number": 0,
-  "size": {
-      "current": {
-        "x": 0,
-        "y": 17,
-        "width": 640,
-        "height": 432
-      },
-      "old": {
-        "x": 0,
-        "y": 17,
-        "width": 640,
-        "height": 432
-      }
+  "name": "dwm-msg",
+  "tags": 8,
+  "window_id": 65011718,
+  "monitor_number": 1,
+  "geometry": {
+    "current": {
+      "x": 1066,
+      "y": 1126,
+      "width": 842,
+      "height": 1022
+    },
+    "old": {
+      "x": 0,
+      "y": 1116,
+      "width": 1918,
+      "height": 1042
+    }
   },
   "size_hints": {
-    "base_width": 60,
-    "base_height": 60,
-    "increase_width" : 1,
-    "increase_height": 1,
-    "max_width": 0,
-    "max_height": 0,
-    "min_width": 68,
-    "min_height": 78
+    "base": {
+      "width": 60,
+      "height": 60
+    },
+    "step": {
+      "width": 1,
+      "height": 1
+    },
+    "max": {
+      "width": 0,
+      "height": 0
+    },
+    "min": {
+      "width": 68,
+      "height": 78
+    },
+    "aspect_ratio": {
+      "min": 0.0,
+      "max": 0.0
+    }
   },
-  "border": {
-    "current_width": 1,
-    "old_width": 0
+  "border_width": {
+    "current": 1,
+    "old": 1
   },
   "states": {
     "is_fixed": false,
     "is_floating": false,
     "is_urgent": false,
-    "is_fullscreen": false,
     "never_focus": false,
-    "old_state": false
+    "old_state": false,
+    "is_fullscreen": false
   }
 }
 ```
