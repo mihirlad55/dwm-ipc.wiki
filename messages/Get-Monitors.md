@@ -6,6 +6,9 @@ similar to this:
 ```
 [
   {
+    "master_factor": 0.55000001192092895508,
+    "num_master": 1,
+    "num": 0,
     "monitor_geometry": {
       "x": 0,
       "y": 0,
@@ -18,9 +21,6 @@ similar to this:
       "width": 1920,
       "height": 1044
     },
-    "master_factor": 0.55000001192092895508,
-    "num_master": 1,
-    "num": 0,
     "tagset": {
       "current": 1,
       "old": 0
