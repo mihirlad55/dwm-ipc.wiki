@@ -8,6 +8,7 @@ The following events can be subscribed to:
 tag_change_event
 layout_change_event
 selected_client_change_event
+selected_monitor_change_event
 ```
 
 The `tag_change_event` is raised when there is a change in the urgent flag for
@@ -22,6 +23,9 @@ changes on any monitor.
 
 Each of the above events are a monitor-specific event and as a result are raised
 when any of these events occur on a particular monitor.
+
+The `selected_monitor_change_event` is raised when the monitor in focus
+(selected monitor )changes.
 
 
 ### Message Request Format

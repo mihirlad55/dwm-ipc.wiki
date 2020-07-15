@@ -61,6 +61,19 @@ provided in the [Get DWM Client command](./Get-DWM-Client) to retrieve
 properties about the clients.
 
 
+### Selected Monitor Change Events
+The `selected_monitor_change_event` event message will have a payload in the
+following format:
+```
+{
+  "selected_monitor_change_event": {
+    "old_moniter_number": 1,
+    "new_monitor_number": 0,
+  }
+}
+```
+
+
 ### Special Notes
 The monitor number corresponds to the index of the monitor where this event
 occured. The monitor numbers are listed in the properties of the monitor which

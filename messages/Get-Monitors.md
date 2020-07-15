@@ -1,6 +1,8 @@
 ## Get Monitors
 This message type is used to retrieve the properties of your monitors. The
-payload of this message type is not used/needed. You will receive a message
+payload of this message type is not used/needed. The order of the monitors is
+not guaranteed to be in any particular order. Do not assume the "num" value is
+associated with the monitor's index in the array. You will receive a message
 similar to this:
 
 ```
@@ -24,6 +26,11 @@ similar to this:
     "tagset": {
       "current": 1,
       "old": 0
+    },
+    "tag_state": {
+      "selected": 1,
+      "occupied": 5,
+      "urgent": 0
     },
     "clients": {
       "selected": 54525966,
