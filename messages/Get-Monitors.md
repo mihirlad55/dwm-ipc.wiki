@@ -11,6 +11,7 @@ similar to this:
     "master_factor": 0.55000001192092895508,
     "num_master": 1,
     "num": 0,
+    "is_selected": true,
     "monitor_geometry": {
       "x": 0,
       "y": 0,
