@@ -7,8 +7,9 @@ The following events can be subscribed to:
 ```
 tag_change_event
 layout_change_event
-selected_client_change_event
-selected_monitor_change_event
+client_focus_change_event
+monitor_focus_change_event
+focused_title_change_event
 ```
 
 The `tag_change_event` is raised when there is a change in the urgent flag for
@@ -16,16 +17,21 @@ any of the clients, change in which tags are occupied by clients, or change in
 the current tags in view.
 
 The `layout_change_event` is raised when the current layout on any of the
-monitors change.
+monitors change (i.e. Monitor-\>lt or Monitor-\>ltsymbol changes).
 
-The `selected_client_change_event` is raised when the currently selected client
-changes on any monitor.
+The `client_focus_change_event` is raised when the focus changes to another
+client on any monitor (i.e. Monitor-\>sel changes).
+
+This `focused_title_change_event` is raised when a currently selected/focused
+client has a title change (Monitor-\>sel.name change). This would be triggered
+when for example a new tab is opened on a focused browser and the window title
+changes.
 
 Each of the above events are a monitor-specific event and as a result are raised
 when any of these events occur on a particular monitor.
 
-The `selected_monitor_change_event` is raised when the monitor in focus
-(selected monitor )changes.
+The `monitor_focus_change_event` is raised when the monitor in focus (i.e.
+selmon) changes.
 
 
 ### Message Request Format

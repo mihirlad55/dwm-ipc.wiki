@@ -44,37 +44,53 @@ format:
 ```
 
 
-### Selected Client Change Events
-The `selected_client_change_event` event message will have a payload in the
+### Client Focus Change Events
+The `client_focus_change_event` event message will have a payload in the
 following format:
 ```
 {
-  "selected_client_change_event": {
+  "client_focus_change_event": {
     "moniter_number": 1,
     "old_win_id": 67108870,
     "new_win_id": 65011718
   }
 }
 ```
-The values associated with the `old` and `new` keys are window XIDs that can be
-provided in the [Get DWM Client command](./Get-DWM-Client) to retrieve
-properties about the clients.
 
 
-### Selected Monitor Change Events
-The `selected_monitor_change_event` event message will have a payload in the
+### Monitor Focus Change Events
+The `monitor_focus_change_event` event message will have a payload in the
 following format:
 ```
 {
-  "selected_monitor_change_event": {
-    "old_moniter_number": 1,
+  "monitor_focus_change_event": {
+    "old_monitor_number": 1,
     "new_monitor_number": 0,
   }
 }
 ```
 
 
+### Focused Title Change Events
+The `focused_title_change_event` event message will have a payload in the
+following format:
+```
+{
+  "focused_title_change_event": {
+    "monitor_number": 0,
+    "client_window_id": 224214,
+    "old_name": "~",
+    "new_name": "nvim"
+  }
+}
+```
+
+
 ### Special Notes
+The values associated with the `old_win_id`, `client_window_id` and `new_win_id`
+keys are window XIDs that can be provided in the [Get DWM Client
+command](./Get-DWM-Client) to retrieve properties about the clients.
+
 The monitor number corresponds to the index of the monitor where this event
 occured. The monitor numbers are listed in the properties of the monitor which
 can be retrieved using the [Get Monitors command](./Get-Monitors).
