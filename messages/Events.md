@@ -86,6 +86,35 @@ following format:
 ```
 
 
+### Focused State Change Events
+The `focused_state_change_event` event message will have a payload in the
+following format:
+```
+{
+  "focused_state_change_event": {
+    "monitor_number": 1,
+    "client_window_id": 6291462,
+    "old_state": {
+      "old_state": false,
+      "is_fixed": false,
+      "is_floating": false,
+      "is_fullscreen": false,
+      "is_urgent": false,
+      "never_focus": false
+    },
+    "new_state": {
+      "old_state": false,
+      "is_fixed": false,
+      "is_floating": true,
+      "is_fullscreen": false,
+      "is_urgent": false,
+      "never_focus": false
+    }
+  }
+}
+```
+
+
 ### Special Notes
 The values associated with the `old_win_id`, `client_window_id` and `new_win_id`
 keys are window XIDs that can be provided in the [Get DWM Client

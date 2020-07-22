@@ -10,6 +10,7 @@ layout_change_event
 client_focus_change_event
 monitor_focus_change_event
 focused_title_change_event
+focused_state_change_event
 ```
 
 The `tag_change_event` is raised when there is a change in the urgent flag for
@@ -26,6 +27,15 @@ This `focused_title_change_event` is raised when a currently selected/focused
 client has a title change (Monitor-\>sel.name change). This would be triggered
 when for example a new tab is opened on a focused browser and the window title
 changes.
+
+The `focused_state_change_event` is raised when a currently selected/focused
+client has a state change. The following state changes trigger this event:
+  * oldstate
+  * isfixed
+  * isfloating
+  * isfullscreen
+  * isurgent
+  * neverfocus
 
 Each of the above events are a monitor-specific event and as a result are raised
 when any of these events occur on a particular monitor.
