@@ -37,7 +37,7 @@ static IPCCommand ipccommands[] = {
 If the function takes a single argument, the function should be a
 `void(const Arg*)` function defined in dwm.c where the argument is a pointer to
 an Arg struct. If the function takes multiple arguments, the function should be
-a `void(const Arg *, int)` function whre the first argument is a pointer to an
+a `void(const Arg *, int)` function where the first argument is a pointer to an
 array of Arg structs and the second argument is the number of arguments given.
 The name of the function is also the name of the command.
 
@@ -68,12 +68,12 @@ following format:
 The command name should match one of defined command function names in your
 config.h. The number and types of the arguments provided should also match the
 number and types defined in your config.h. Note that `4.0` is considered a float
-and and `4` is considered an int, and are not interchangable for arguments.
+and and `4` is considered an int, and are not interchangeable for arguments.
 
 
 ### Message Reply Format
 A reply to an `IPC_TYPE_RUN_COMMAND` message will be a JSON document. If the
-command was succesfully received and parsed, you will receive the following
+command was successfully received and parsed, you will receive the following
 reply:
 ```
 {"result": "success"}
@@ -89,6 +89,6 @@ If there was a failure parsing the message, you will receive a reply as follows:
 
 
 ### Special Notes
-At the moment, there is no way to check succesful execution of a function. A
+At the moment, there is no way to check successful execution of a function. A
 successful reply indicates a correct message format including a valid command
 name, the correct number of arguments, and the correct argument types.
