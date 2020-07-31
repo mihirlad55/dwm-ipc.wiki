@@ -8,3 +8,6 @@
     * [Get DWM Client](./Get-DWM-Client)
     * [Subscribe](./Subscribe)
     * [Events](./Events)
+ - [dwm-msg](./dwm-msg)
+    * [Run Command](./dwm-msg-Run-Command)
+    * [Subscribe](./dwm-msg-Subscribe)
